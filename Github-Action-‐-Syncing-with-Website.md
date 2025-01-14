@@ -1,0 +1,1 @@
+Any update to the examples in this repository will automatically update the [website repository](https://github.com/tudat-team/tudat-space) via the [Sync tudat-space submodule](https://github.com/tudat-team/tudatpy-examples/actions/workflows/sync-tudat-space.yml) action by automatically committing to the website repo, triggering a rebuild of the website.
